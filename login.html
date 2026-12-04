@@ -1,0 +1,401 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#102638">
+    <title>Acesso | VIDA LINK GLOBAL</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+<div class="login-page">
+
+    <aside class="login-banner">
+
+        <a href="index.html" class="logo">
+            <div class="logo-icon">
+                <i class="bi bi-heart-pulse-fill"></i>
+            </div>
+
+            <div>
+                <strong>VIDA <span>LINK</span></strong>
+                <small>GLOBAL HEALTH NETWORK</small>
+            </div>
+        </a>
+
+        <div class="banner-content">
+
+            <div class="banner-tag">
+                <i class="bi bi-globe-americas"></i>
+                UMA REDE SEM FRONTEIRAS
+            </div>
+
+            <h1>Conectando pessoas. <span>Construindo possibilidades.</span></h1>
+
+            <p>
+                Faça parte de uma iniciativa internacional
+                que busca aproximar pacientes, doadores
+                e instituições de saúde.
+            </p>
+
+            <div class="banner-features">
+
+                <div>
+                    <i class="bi bi-shield-check"></i>
+                    <span>Privacidade e segurança</span>
+                </div>
+
+                <div>
+                    <i class="bi bi-globe2"></i>
+                    <span>Conexões internacionais</span>
+                </div>
+
+                <div>
+                    <i class="bi bi-hospital"></i>
+                    <span>Rede institucional</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="banner-footer">
+            © 2026 VIDA LINK GLOBAL
+        </div>
+
+    </aside>
+
+    <main class="login-main">
+
+        <a href="index.html" class="back-home">
+            <i class="bi bi-arrow-left"></i>
+            Voltar para o início
+        </a>
+
+        <div class="form-container">
+
+            <div class="mobile-logo">
+                <div class="logo-icon">
+                    <i class="bi bi-heart-pulse-fill"></i>
+                </div>
+
+                <strong>VIDA <span>LINK</span></strong>
+            </div>
+
+            <div class="form-heading">
+
+                <span class="form-label">ÁREA DE ACESSO</span>
+
+                <h2 id="formTitle">Bem-vindo de volta!</h2>
+
+                <p id="formDescription">
+                    Entre na sua conta para continuar.
+                </p>
+
+            </div>
+
+            <div class="form-tabs">
+
+                <button type="button" class="tab active" id="loginTab">
+                    Entrar
+                </button>
+
+                <button type="button" class="tab" id="registerTab">
+                    Criar conta
+                </button>
+
+            </div>
+
+            <form id="loginForm">
+
+                <div class="field-group">
+
+                    <label for="loginEmail">E-mail</label>
+
+                    <div class="input-wrapper">
+                        <i class="bi bi-envelope"></i>
+
+                        <input
+                            type="email"
+                            id="loginEmail"
+                            placeholder="seuemail@exemplo.com"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+                <div class="field-group">
+
+                    <label for="loginPassword">Senha</label>
+
+                    <div class="input-wrapper">
+                        <i class="bi bi-lock"></i>
+
+                        <input
+                            type="password"
+                            id="loginPassword"
+                            placeholder="Digite sua senha"
+                            autocomplete="current-password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="password-toggle"
+                            data-target="loginPassword"
+                            aria-label="Mostrar senha"
+                        >
+                            <i class="bi bi-eye"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+                <div class="form-options">
+
+                    <label class="remember">
+                        <input type="checkbox" id="remember">
+                        <span>Manter conectado</span>
+                    </label>
+
+                    <button
+                        type="button"
+                        class="text-button"
+                        id="forgotPassword"
+                    >
+                        Esqueceu a senha?
+                    </button>
+
+                </div>
+
+                <button type="submit" class="submit-button">
+                    Entrar na plataforma
+                    <i class="bi bi-arrow-right"></i>
+                </button>
+
+            </form>
+
+            <form id="registerForm" hidden>
+
+                <div class="field-group">
+
+                    <label for="accountType">Tipo de conta</label>
+
+                    <div class="input-wrapper">
+                        <i class="bi bi-person-badge"></i>
+
+                        <select id="accountType" required>
+                            <option value="">Selecione seu perfil</option>
+                            <option value="patient">Paciente</option>
+                            <option value="donor">Doador</option>
+                            <option value="hospital">Hospital / Instituição</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="field-group">
+
+                    <label for="fullName" id="nameLabel">Nome completo</label>
+
+                    <div class="input-wrapper">
+                        <i class="bi bi-person"></i>
+
+                        <input
+                            type="text"
+                            id="fullName"
+                            placeholder="Digite seu nome completo"
+                            autocomplete="name"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+                <div class="field-group" id="institutionGroup" hidden>
+
+                    <label for="institutionName">Nome da instituição</label>
+
+                    <div class="input-wrapper">
+                        <i class="bi bi-hospital"></i>
+
+                        <input
+                            type="text"
+                            id="institutionName"
+                            placeholder="Nome oficial do hospital"
+                        >
+                    </div>
+
+                </div>
+
+                <div class="field-group">
+
+                    <label for="registerEmail">E-mail</label>
+
+                    <div class="input-wrapper">
+                        <i class="bi bi-envelope"></i>
+
+                        <input
+                            type="email"
+                            id="registerEmail"
+                            placeholder="seuemail@exemplo.com"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+                <div class="field-group">
+
+                    <label for="country">País</label>
+
+                    <div class="input-wrapper">
+                        <i class="bi bi-globe"></i>
+
+                        <select id="country" required>
+                            <option value="">Selecione seu país</option>
+                            <option value="Brasil">Brasil</option>
+                            <option value="Portugal">Portugal</option>
+                            <option value="Estados Unidos">Estados Unidos</option>
+                            <option value="Canadá">Canadá</option>
+                            <option value="Alemanha">Alemanha</option>
+                            <option value="França">França</option>
+                            <option value="Espanha">Espanha</option>
+                            <option value="Itália">Itália</option>
+                            <option value="Reino Unido">Reino Unido</option>
+                            <option value="Argentina">Argentina</option>
+                            <option value="Chile">Chile</option>
+                            <option value="Japão">Japão</option>
+                            <option value="China">China</option>
+                            <option value="Índia">Índia</option>
+                            <option value="Austrália">Austrália</option>
+                            <option value="Outro">Outro país</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="field-group">
+
+                    <label for="city">Cidade</label>
+
+                    <div class="input-wrapper">
+                        <i class="bi bi-geo-alt"></i>
+
+                        <input
+                            type="text"
+                            id="city"
+                            placeholder="Sua cidade"
+                            autocomplete="address-level2"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+                <div class="field-group">
+
+                    <label for="registerPassword">Criar senha</label>
+
+                    <div class="input-wrapper">
+                        <i class="bi bi-lock"></i>
+
+                        <input
+                            type="password"
+                            id="registerPassword"
+                            placeholder="Mínimo de 8 caracteres"
+                            autocomplete="new-password"
+                            minlength="8"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="password-toggle"
+                            data-target="registerPassword"
+                            aria-label="Mostrar senha"
+                        >
+                            <i class="bi bi-eye"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+                <div class="field-group">
+
+                    <label for="confirmPassword">Confirmar senha</label>
+
+                    <div class="input-wrapper">
+                        <i class="bi bi-lock-fill"></i>
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            placeholder="Digite a senha novamente"
+                            autocomplete="new-password"
+                            minlength="8"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+                <label class="terms">
+
+                    <input type="checkbox" id="acceptTerms" required>
+
+                    <span>
+                        Li e aceito os termos de uso e a política de privacidade.
+                    </span>
+
+                </label>
+
+                <button type="submit" class="submit-button">
+                    Criar minha conta
+                    <i class="bi bi-arrow-right"></i>
+                </button>
+
+            </form>
+
+            <div class="security-note">
+                <i class="bi bi-shield-lock-fill"></i>
+
+                <span>
+                    Seus dados devem ser tratados com segurança e confidencialidade.
+                </span>
+            </div>
+
+            <div class="demo-notice">
+                <i class="bi bi-info-circle"></i>
+
+                <span>
+                    Versão de interface: o cadastro e o login ainda não estão conectados a um servidor.
+                </span>
+            </div>
+
+        </div>
+
+        <div class="main-footer">
+            VIDA LINK GLOBAL · Conectando possibilidades
+        </div>
+
+    </main>
+
+</div>
+
+<script src="login.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,1080 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102638">
+<meta name="description" content="VIDA LINK GLOBAL - Plataforma internacional de conexão entre pacientes, doadores e hospitais.">
+<title>VIDA LINK GLOBAL | Conectando Vidas</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<style>
+:root {
+    --navy: #102638;
+    --navy2: #18394b;
+    --green: #19b99a;
+    --green-light: #e8f8f3;
+    --white: #ffffff;
+    --gray: #64748b;
+    --background: #f7faf9;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--navy);
+    background: var(--background);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.container {
+    width: min(1180px, 90%);
+    margin: auto;
+}
+
+/* NAVBAR */
+
+header {
+    height: 82px;
+    background: rgba(255,255,255,.96);
+    border-bottom: 1px solid #e9efef;
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(15px);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.logo-icon {
+    width: 43px;
+    height: 43px;
+    background: var(--green);
+    border-radius: 13px;
+    display: grid;
+    place-items: center;
+    color: white;
+    font-size: 24px;
+}
+
+.logo-text {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 800;
+    font-size: 20px;
+    letter-spacing: -.7px;
+}
+
+.logo-text span {
+    color: var(--green);
+}
+
+.logo small {
+    display: block;
+    color: #82929b;
+    font-size: 9px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav-links a {
+    font-size: 13px;
+    font-weight: 600;
+    color: #526575;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--green);
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.btn {
+    border: none;
+    border-radius: 9px;
+    padding: 13px 21px;
+    font-weight: 700;
+    font-size: 13px;
+    transition: .3s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid #dce7e7;
+    color: var(--navy);
+}
+
+.btn-outline:hover {
+    background: #f0f7f5;
+}
+
+.btn-primary {
+    background: var(--green);
+    color: white;
+    box-shadow: 0 5px 15px #19b99a35;
+}
+
+.btn-primary:hover {
+    background: #119c82;
+    transform: translateY(-2px);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 26px;
+    color: var(--navy);
+}
+
+/* HERO */
+
+.hero {
+    padding: 85px 0 90px;
+    overflow: hidden;
+    background:
+    radial-gradient(circle at 90% 15%, #d7f5ec 0, transparent 35%),
+    linear-gradient(120deg,#ffffff,#f1faf7);
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 14px;
+    background: var(--green-light);
+    border-radius: 30px;
+    color: #13967c;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+
+.tag i {
+    font-size: 15px;
+}
+
+.hero h1 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(38px,5vw,61px);
+    line-height: 1.12;
+    letter-spacing: -2.8px;
+    margin-bottom: 24px;
+}
+
+.hero h1 span {
+    color: var(--green);
+}
+
+.hero-description {
+    color: var(--gray);
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 510px;
+    margin-bottom: 30px;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 13px;
+    flex-wrap: wrap;
+}
+
+.hero-actions .btn {
+    padding: 16px 23px;
+}
+
+.hero-note {
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #788993;
+    font-size: 12px;
+}
+
+.hero-note i {
+    color: var(--green);
+    font-size: 17px;
+}
+
+.hero-image {
+    position: relative;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    border-radius: 24px;
+    box-shadow: 0 25px 60px #10263825;
+}
+
+.image-card {
+    position: absolute;
+    left: -35px;
+    bottom: 30px;
+    background: white;
+    padding: 17px 20px;
+    border-radius: 14px;
+    box-shadow: 0 12px 35px #10263818;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.image-card i {
+    background: var(--green-light);
+    color: var(--green);
+    width: 43px;
+    height: 43px;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    font-size: 22px;
+}
+
+.image-card strong {
+    display: block;
+    font-size: 13px;
+}
+
+.image-card small {
+    color: var(--gray);
+    font-size: 11px;
+}
+
+/* INDICADORES */
+
+.indicators {
+    background: white;
+    padding: 35px 0;
+    border-bottom: 1px solid #edf1f1;
+}
+
+.indicators-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+.indicator {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.indicator i {
+    font-size: 29px;
+    color: var(--green);
+}
+
+.indicator strong {
+    display: block;
+    font-size: 14px;
+}
+
+.indicator span {
+    color: var(--gray);
+    font-size: 12px;
+}
+
+/* SEÇÕES */
+
+section {
+    scroll-margin-top: 90px;
+}
+
+.section {
+    padding: 90px 0;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 50px;
+}
+
+.section-heading .tag {
+    margin-bottom: 17px;
+}
+
+.section-heading h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 36px;
+    letter-spacing: -1.5px;
+    margin-bottom: 15px;
+}
+
+.section-heading p {
+    color: var(--gray);
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* CARDS */
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.service-card {
+    background: white;
+    border: 1px solid #e9eeee;
+    border-radius: 17px;
+    padding: 30px;
+    transition: .3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 40px #10263812;
+    border-color: #b9e8dc;
+}
+
+.card-icon {
+    width: 54px;
+    height: 54px;
+    background: var(--green-light);
+    color: var(--green);
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    font-size: 26px;
+    margin-bottom: 22px;
+}
+
+.service-card h3 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: var(--gray);
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 23px;
+}
+
+.card-link {
+    color: #119c82;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+/* COMO FUNCIONA */
+
+.how-section {
+    background: var(--navy);
+    color: white;
+}
+
+.how-section .section-heading p {
+    color: #afc2ca;
+}
+
+.how-section .section-heading h2 {
+    color: white;
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+
+.step {
+    padding: 25px 20px;
+    border: 1px solid #ffffff20;
+    background: #ffffff08;
+    border-radius: 15px;
+}
+
+.step-number {
+    font-size: 30px;
+    font-weight: 800;
+    color: var(--green);
+    margin-bottom: 20px;
+}
+
+.step h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.step p {
+    color: #b1c3cb;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* INTERNACIONAL */
+
+.global-section {
+    background: #eef8f5;
+}
+
+.global-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.global-content img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px #10263816;
+}
+
+.global-text h2 {
+    font-family: 'Manrope',sans-serif;
+    font-size: 37px;
+    letter-spacing: -1.5px;
+    margin-bottom: 20px;
+}
+
+.global-text p {
+    color: var(--gray);
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.global-list {
+    list-style: none;
+    display: grid;
+    gap: 16px;
+}
+
+.global-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.global-list i {
+    color: var(--green);
+    font-size: 18px;
+}
+
+/* CTA */
+
+.cta {
+    padding: 75px 0;
+    background: white;
+}
+
+.cta-box {
+    background: linear-gradient(120deg,#102638,#1c4555);
+    border-radius: 23px;
+    padding: 55px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    color: white;
+}
+
+.cta-box h2 {
+    font-family: 'Manrope',sans-serif;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.cta-box p {
+    color: #b9cbd2;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* FOOTER */
+
+footer {
+    background: #0b1c29;
+    color: white;
+    padding: 55px 0 25px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+    padding-bottom: 40px;
+}
+
+.footer-description {
+    color: #9bafb9;
+    font-size: 12px;
+    line-height: 1.9;
+    max-width: 350px;
+    margin-top: 20px;
+}
+
+.footer-column h4 {
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.footer-column a {
+    display: block;
+    color: #9bafb9;
+    font-size: 12px;
+    margin-bottom: 14px;
+}
+
+.footer-column a:hover {
+    color: var(--green);
+}
+
+.footer-bottom {
+    border-top: 1px solid #ffffff18;
+    padding-top: 25px;
+    color: #8297a2;
+    font-size: 11px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:900px) {
+    .nav-links {
+        gap: 15px;
+    }
+
+    .hero-content {
+        gap: 30px;
+    }
+
+    .hero-image img {
+        height: 360px;
+    }
+
+    .steps {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width:700px) {
+    header {
+        height: 72px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 72px;
+        left: 0;
+        right: 0;
+        background: white;
+        padding: 25px 5%;
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        border-bottom: 1px solid #e9eeee;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-buttons .btn-outline {
+        display: none;
+    }
+
+    .nav-buttons .btn {
+        padding: 11px 13px;
+        font-size: 11px;
+    }
+
+    .hero {
+        padding: 60px 0;
+    }
+
+    .hero-content,
+    .global-content {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero-image img {
+        height: 310px;
+    }
+
+    .image-card {
+        left: 10px;
+    }
+
+    .indicators-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .indicator {
+        justify-content: flex-start;
+    }
+
+    .section {
+        padding: 65px 0;
+    }
+
+    .section-heading h2,
+    .global-text h2 {
+        font-size: 29px;
+    }
+
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .steps {
+        grid-template-columns: 1fr;
+    }
+
+    .cta-box {
+        padding: 35px 25px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .cta-box h2 {
+        font-size: 25px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .footer-grid > div:first-child {
+        grid-column: 1/-1;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container navbar">
+
+        <a href="#" class="logo">
+            <div class="logo-icon">
+                <i class="bi bi-heart-pulse-fill"></i>
+            </div>
+            <div class="logo-text">
+                VIDA <span>LINK</span>
+                <small>GLOBAL HEALTH NETWORK</small>
+            </div>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#funcionamento">Como funciona</a>
+            <a href="#global">Internacional</a>
+        </nav>
+<div class="nav-buttons">
+    <a href="login.html" class="btn btn-outline">Entrar</a>
+    <a href="cadastro.html" class="btn btn-primary">Criar conta <i class="bi bi-arrow-right"></i></a>
+</div>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+            <i class="bi bi-list"></i>
+        </button>
+
+    </div>
+</header>
+
+<main>
+
+<section class="hero" id="inicio">
+    <div class="container hero-content">
+
+        <div>
+            <div class="tag">
+                <i class="bi bi-globe-americas"></i>
+                CONECTANDO VIDAS SEM FRONTEIRAS
+            </div>
+
+            <h1>
+                A esperança não conhece <span>fronteiras.</span>
+            </h1>
+
+            <p class="hero-description">
+                Uma plataforma internacional que conecta pacientes,
+                doadores e hospitais, aproximando pessoas e instituições
+                por meio da tecnologia e da colaboração global.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#acesso" class="btn btn-primary">
+                    Conheça a plataforma <i class="bi bi-arrow-right"></i>
+                </a>
+
+                <a href="#funcionamento" class="btn btn-outline">
+                    Como funciona
+                </a>
+            </div>
+
+            <div class="hero-note">
+                <i class="bi bi-shield-check"></i>
+                Compromisso com a segurança e a privacidade.
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1100&q=85" alt="Profissionais de saúde em ambiente hospitalar">
+
+            <div class="image-card">
+                <i class="bi bi-heart-pulse"></i>
+                <div>
+                    <strong>Conexões que importam</strong>
+                    <small>Saúde, tecnologia e colaboração.</small>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<div class="indicators">
+    <div class="container indicators-grid">
+
+        <div class="indicator">
+            <i class="bi bi-globe2"></i>
+            <div>
+                <strong>Alcance internacional</strong>
+                <span>Conexões entre diferentes países</span>
+            </div>
+        </div>
+
+        <div class="indicator">
+            <i class="bi bi-hospital"></i>
+            <div>
+                <strong>Rede institucional</strong>
+                <span>Hospitais e centros especializados</span>
+            </div>
+        </div>
+
+        <div class="indicator">
+            <i class="bi bi-shield-lock"></i>
+            <div>
+                <strong>Privacidade</strong>
+                <span>Proteção de informações sensíveis</span>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<section class="section" id="sobre">
+    <div class="container">
+
+        <div class="section-heading">
+            <div class="tag">NOSSA MISSÃO</div>
+            <h2>Mais do que tecnologia. Uma rede de possibilidades.</h2>
+            <p>
+                O VIDA LINK nasceu com o propósito de aproximar
+                pessoas e instituições envolvidas nos processos
+                de transplantes, promovendo colaboração internacional
+                e acesso à informação.
+            </p>
+        </div>
+
+        <div class="cards-grid">
+
+            <article class="service-card">
+                <div class="card-icon">
+                    <i class="bi bi-heart-pulse"></i>
+                </div>
+                <h3>Medula óssea</h3>
+                <p>
+                    Apoio à conexão institucional de pacientes
+                    e registros oficiais de doadores, considerando
+                    a compatibilidade genética.
+                </p>
+                <a href="#funcionamento" class="card-link">Saiba mais →</a>
+            </article>
+
+            <article class="service-card">
+                <div class="card-icon">
+                    <i class="bi bi-activity"></i>
+                </div>
+                <h3>Transplante renal</h3>
+                <p>
+                    Conexão com instituições responsáveis pelo
+                    acompanhamento de pacientes e processos
+                    oficiais de transplante de rins.
+                </p>
+                <a href="#funcionamento" class="card-link">Saiba mais →</a>
+            </article>
+
+            <article class="service-card">
+                <div class="card-icon">
+                    <i class="bi bi-hospital"></i>
+                </div>
+                <h3>Rede de hospitais</h3>
+                <p>
+                    Espaço institucional para hospitais,
+                    profissionais e centros especializados
+                    participarem da plataforma.
+                </p>
+                <a href="#global" class="card-link">Saiba mais →</a>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<section class="section how-section" id="funcionamento">
+    <div class="container">
+
+        <div class="section-heading">
+            <div class="tag">COMO FUNCIONA</div>
+            <h2>Uma jornada construída em conjunto.</h2>
+            <p>
+                Uma estrutura pensada para facilitar a comunicação
+                entre pacientes, doadores e instituições autorizadas.
+            </p>
+        </div>
+
+        <div class="steps">
+
+            <div class="step">
+                <div class="step-number">01</div>
+                <h3>Cadastro</h3>
+                <p>
+                    Pacientes, doadores e hospitais criam seus
+                    perfis e informam os dados necessários.
+                </p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">02</div>
+                <h3>Validação</h3>
+                <p>
+                    As informações institucionais e os cadastros
+                    passam por processos de verificação.
+                </p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">03</div>
+                <h3>Conexão</h3>
+                <p>
+                    A plataforma facilita o encaminhamento
+                    de informações aos serviços competentes.
+                </p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">04</div>
+                <h3>Acompanhamento</h3>
+                <p>
+                    Os usuários acompanham o andamento
+                    das solicitações autorizadas.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="section global-section" id="global">
+    <div class="container global-content">
+
+        <div>
+            <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=1100&q=85" alt="Mapa mundial representando conexões internacionais">
+        </div>
+
+        <div class="global-text">
+            <div class="tag">VIDA LINK GLOBAL</div>
+
+            <h2>O mundo inteiro conectado por um propósito.</h2>
+
+            <p>
+                Pacientes, doadores e hospitais poderão estar
+                em diferentes países. Nossa proposta é construir
+                uma rede internacional que facilite a colaboração
+                entre instituições, respeitando as regulamentações
+                e os sistemas de saúde de cada território.
+            </p>
+
+            <ul class="global-list">
+                <li><i class="bi bi-check-circle-fill"></i> Cadastro de diferentes nacionalidades</li>
+                <li><i class="bi bi-check-circle-fill"></i> Suporte a vários idiomas</li>
+                <li><i class="bi bi-check-circle-fill"></i> Localização internacional</li>
+                <li><i class="bi bi-check-circle-fill"></i> Conexão entre instituições</li>
+                <li><i class="bi bi-check-circle-fill"></i> Privacidade e segurança de dados</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<section class="cta" id="acesso">
+    <div class="container">
+        <div class="cta-box">
+
+            <div>
+                <h2>O futuro da conexão começa aqui.</h2>
+                <p>
+                    Conheça a proposta do VIDA LINK e faça parte
+                    de uma iniciativa de colaboração internacional em saúde.
+                </p>
+            </div>
+
+            <a href="mailto:contato@vidalink.global" class="btn btn-primary">
+                Fale conosco <i class="bi bi-arrow-right"></i>
+            </a>
+
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div>
+                <a href="#" class="logo">
+                    <div class="logo-icon">
+                        <i class="bi bi-heart-pulse-fill"></i>
+                    </div>
+                    <div class="logo-text" style="color:white">
+                        VIDA <span>LINK</span>
+                        <small>GLOBAL HEALTH NETWORK</small>
+                    </div>
+                </a>
+
+                <p class="footer-description">
+                    Uma iniciativa de tecnologia e colaboração
+                    internacional voltada à conexão entre pacientes,
+                    doadores e instituições de saúde.
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h4>Plataforma</h4>
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre nós</a>
+                <a href="#servicos">Transplantes</a>
+                <a href="#global">Internacional</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Informações</h4>
+                <a href="#funcionamento">Como funciona</a>
+                <a href="#acesso">Contato</a>
+                <a href="#sobre">Privacidade</a>
+                <a href="#sobre">Segurança</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 VIDA LINK GLOBAL. Todos os direitos reservados.</span>
+            <span>Conectando possibilidades. Transformando o futuro.</span>
+        </div>
+
+    </div>
+</footer>
+
+<script>
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+
+menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+
+    menuToggle.innerHTML = navLinks.classList.contains('active')
+        ? '<i class="bi bi-x-lg"></i>'
+        : '<i class="bi bi-list"></i>';
+});
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+        menuToggle.innerHTML = '<i class="bi bi-list"></i>';
+    });
+});
+</script>
+
+</body>
+</html>
